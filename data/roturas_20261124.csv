@@ -1,0 +1,13 @@
+﻿fecha,maquina,tipo_rotura,cantidad,categoria
+20261124,REURDIDORA # 03,Revientes en peine,22,rotura
+20261124,REURDIDORA # 03,Hilo debil,16,rotura
+20261124,REURDIDORA # 03,Transferencias,14,rotura
+20261124,REURDIDORA # 03,Hilo suelto,10,rotura
+20261124,REURDIDORA # 03,Calzas,29,paro
+20261124,REURDIDORA # 03,Enredo de cinta,24,paro
+20261124,REURDIDORA # 05,Revientes en peine,19,rotura
+20261124,REURDIDORA # 05,Transferencias,8,rotura
+20261124,REURDIDORA # 05,Hilo suelto,6,rotura
+20261124,REURDIDORA # 05,Hilo debil,4,rotura
+20261124,REURDIDORA # 05,Enredo de cinta,7,paro
+20261124,REURDIDORA # 05,Calzas,5,paro
