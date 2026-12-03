@@ -1,0 +1,24 @@
+﻿fecha,maquina,tipo_rotura,cantidad,categoria
+20261202,REURDIDORA # 05,Hilos rotos o picados,43,rotura
+20261202,REURDIDORA # 05,Revientes en peine,28,rotura
+20261202,REURDIDORA # 05,Hilo debil,26,rotura
+20261202,REURDIDORA # 05,Hilo suelto,10,rotura
+20261202,REURDIDORA # 05,Transferencias,10,rotura
+20261202,REURDIDORA # 05,Enredo de cinta,25,paro
+20261202,REURDIDORA # 05,Calzas,22,paro
+20261202,REURDIDORA # 06,Revientes en peine,70,rotura
+20261202,REURDIDORA # 06,Transferencias,48,rotura
+20261202,REURDIDORA # 06,Hilos cruzados,34,rotura
+20261202,REURDIDORA # 06,Hilo suelto,30,rotura
+20261202,REURDIDORA # 06,Hilo debil,12,rotura
+20261202,REURDIDORA # 06,Enredos de cintas,7,rotura
+20261202,REURDIDORA # 06,Nudo flojo,3,rotura
+20261202,REURDIDORA # 06,Mona o motas,2,rotura
+20261202,REURDIDORA # 06,Calzas,69,paro
+20261202,REURDIDORA # 06,Enredo de cinta,48,paro
+20261202,REURDIDORA # 07,Revientes en peine,19,rotura
+20261202,REURDIDORA # 07,Hilo suelto,16,rotura
+20261202,REURDIDORA # 07,Hilo debil,5,rotura
+20261202,REURDIDORA # 07,Transferencias,4,rotura
+20261202,REURDIDORA # 07,Calzas,16,paro
+20261202,REURDIDORA # 07,Enredo de cinta,12,paro
