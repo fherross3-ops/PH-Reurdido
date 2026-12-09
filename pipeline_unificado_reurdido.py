@@ -302,6 +302,54 @@ def main():
     procesar_pdfs_tiempos()
 
     print("\n" + "="*60)
+    # ==========================================
+    # GENERAR MANIFEST (NUEVO)
+    # ==========================================
+    print("\n" + "="*60)
+    print("📝 Generando manifest.json...")
+    print("="*60)
+
+    import json
+    manifest_path = DATA_SALIDA / "manifest.json"
+
+    CLAVES_MAESTRAS = {
+        "comentarios": "comentarios.csv",
+        "config": "config.csv",
+    }
+
+    manifest = None
+    if manifest_path.exists():
+        try:
+            with open(manifest_path, "r", encoding="utf-8") as f:
+                manifest = json.load(f)
+        except Exception as e:
+            print(f"  ⚠️ No se pudo leer manifest existente: {e}")
+
+    if manifest is None:
+        manifest = {"reurdido": [], "roturas": [], "tiempos_perdidos": []}
+
+    for clave, valor_default in CLAVES_MAESTRAS.items():
+        if clave not in manifest or not manifest[clave]:
+            manifest[clave] = valor_default
+            print(f"  📝 {clave} restaurado a {valor_default}")
+
+    for categoria, patron in [
+        ("reurdido", "reurdido_*.csv"),
+        ("roturas", "roturas_*.csv"),
+        ("tiempos_perdidos", "tiempos_perdidos_*.csv"),
+    ]:
+        if categoria not in manifest:
+            manifest[categoria] = []
+        for csv_file in sorted(DATA_SALIDA.glob(patron)):
+            nombre = csv_file.name
+            if nombre not in manifest[categoria]:
+                manifest[categoria].append(nombre)
+                print(f"  📝 Agregado a {categoria}: {nombre}")
+
+    with open(manifest_path, "w", encoding="utf-8") as f:
+        json.dump(manifest, f, indent=2, ensure_ascii=False)
+    print(f"  ✅ manifest.json guardado")
+
     print("✨ ¡PROCESO COMPLETADO CON ÉXITO!")
     print(f"📁 Los archivos CSV finales están listos en: {DATA_SALIDA.resolve()}")
     print("="*60)
