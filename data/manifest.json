@@ -62,7 +62,8 @@
     "reurdido_20261202.csv",
     "reurdido_20261203.csv",
     "reurdido_20261204.csv",
-    "reurdido_20261208.csv"
+    "reurdido_20261208.csv",
+    "reurdido_20261209.csv"
   ],
   "roturas": [
     "roturas_20260901.csv",
@@ -132,7 +133,8 @@
     "roturas_20261202.csv",
     "roturas_20261203.csv",
     "roturas_20261204.csv",
-    "roturas_20261208.csv"
+    "roturas_20261208.csv",
+    "roturas_20261209.csv"
   ],
   "tiempos_perdidos": [
     "tiempos_perdidos_20260901.csv",
@@ -233,7 +235,8 @@
     "tiempos_perdidos_20261205.csv",
     "tiempos_perdidos_20261206.csv",
     "tiempos_perdidos_20261207.csv",
-    "tiempos_perdidos_20261208.csv"
+    "tiempos_perdidos_20261208.csv",
+    "tiempos_perdidos_20261209.csv"
   ],
   "comentarios": "comentarios.csv",
   "config": "config.csv"
