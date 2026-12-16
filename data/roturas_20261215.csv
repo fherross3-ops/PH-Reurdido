@@ -1,0 +1,16 @@
+﻿fecha,maquina,tipo_rotura,cantidad,categoria
+20261215,REURDIDORA # 03,Nudo flojo,8,rotura
+20261215,REURDIDORA # 03,Hilo debil,7,rotura
+20261215,REURDIDORA # 03,Revientes en peine,5,rotura
+20261215,REURDIDORA # 03,Hilos cruzados,3,rotura
+20261215,REURDIDORA # 03,Transferencias,3,rotura
+20261215,REURDIDORA # 03,Hilo suelto,2,rotura
+20261215,REURDIDORA # 03,Calzas,9,paro
+20261215,REURDIDORA # 03,Enredo de cinta,6,paro
+20261215,REURDIDORA # 06,Revientes en peine,2,rotura
+20261215,REURDIDORA # 06,Calzas,6,paro
+20261215,REURDIDORA # 06,Enredo de cinta,2,paro
+20261215,REURDIDORA # 07,Transferencias,3,rotura
+20261215,REURDIDORA # 07,Revientes en peine,3,rotura
+20261215,REURDIDORA # 07,Hilo debil,2,rotura
+20261215,REURDIDORA # 07,Enredo de cinta,1,paro
