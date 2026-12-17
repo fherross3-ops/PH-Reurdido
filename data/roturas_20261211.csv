@@ -3,8 +3,8 @@
 20261211,REURDIDORA # 03,Hilos rotos o picados,13,rotura
 20261211,REURDIDORA # 03,Hilo suelto,8,rotura
 20261211,REURDIDORA # 03,Transferencias,8,rotura
-20261211,REURDIDORA # 03,Hilos cruzados,7,rotura
 20261211,REURDIDORA # 03,Descruce de hilo,7,rotura
+20261211,REURDIDORA # 03,Hilos cruzados,7,rotura
 20261211,REURDIDORA # 03,Hilo debil,3,rotura
 20261211,REURDIDORA # 03,Enredos de cintas,2,rotura
 20261211,REURDIDORA # 03,Hilos sobrantes,1,rotura
@@ -24,7 +24,7 @@
 20261211,REURDIDORA # 07,Hilos rotos o picados,11,rotura
 20261211,REURDIDORA # 07,Descruce de hilo,8,rotura
 20261211,REURDIDORA # 07,Hilos cruzados,6,rotura
-20261211,REURDIDORA # 07,Hilo debil,2,rotura
 20261211,REURDIDORA # 07,Transferencias,2,rotura
+20261211,REURDIDORA # 07,Hilo debil,2,rotura
 20261211,REURDIDORA # 07,Enredo de cinta,33,paro
 20261211,REURDIDORA # 07,Calzas,12,paro
